@@ -8,23 +8,12 @@
 <body>
     <h1>Multiplication two numbers</h1>
     
-    <form method="post">
-        <label for="numero1">Number 1:</label>
-        <input type="number" id="numero1" name="numero1" required>
-        <br><br>
-        
-        <label for="numero2">Number 2:</label>
-        <input type="number" id="numero2" name="numero2" required>
-        <br><br>
-        
-        <button type="submit">Multiply</button>
-    </form>
     <?php
         // Verificar si el formulario fue enviado
-        if ($_SERVER["REQUEST_METHOD"] == "POST") {
+        {
             // Obtener los números ingresados por el usuario
-            $numero1 = $_POST["numero1"];
-            $numero2 = $_POST["numero2"];
+            $numero1 = 2;
+            $numero2 = 6;
             
             // Calcular el resultado de la multiplicación
             $resultado = $numero1 * $numero2;
