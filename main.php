@@ -27,20 +27,28 @@
 
             
             // Calcular el resultado de la multiplicación
-            $resultado = $numero1 * $numero2;
-            $resultado = $numero1 * $numero3;
-            $resultado = $numero1 * $numero4;
-            $resultado = $numero1 * $numero5;
-            $resultado = $numero1 * $numero6;
-            $resultado = $numero1 * $numero7;
-            $resultado = $numero1 * $numero8;
-            $resultado = $numero1 * $numero9;
-            $resultado = $numero1 * $numero10;
+            $resultado1 = $numero1 * $numero2;
+            $resultado2 = $numero1 * $numero3;
+            $resultado3 = $numero1 * $numero4;
+            $resultado4 = $numero1 * $numero5;
+            $resultado5 = $numero1 * $numero6;
+            $resultado6 = $numero1 * $numero7;
+            $resultado7 = $numero1 * $numero8;
+            $resultado8 = $numero1 * $numero9;
+            $resultado9 = $numero1 * $numero10;
 
 
             // Mostrar el resultado
             echo "<h2>Result:</h2>";
-            echo "<p>The result  $numero1 x $numero2 is: $resultado</p>";
+            echo "<p>The result  $numero1 x $numero2 is: $resultado1</p>";
+            echo "<p>The result  $numero1 x $numero3 is: $resultado2</p>";
+            echo "<p>The result  $numero1 x $numero4 is: $resultado3</p>";
+            echo "<p>The result  $numero1 x $numero5 is: $resultado4</p>";
+            echo "<p>The result  $numero1 x $numero6 is: $resultado5</p>";
+            echo "<p>The result  $numero1 x $numero7 is: $resultado6</p>";
+            echo "<p>The result  $numero1 x $numero8 is: $resultado7</p>";
+            echo "<p>The result  $numero1 x $numero9 is: $resultado8</p>";
+            echo "<p>The result  $numero1 x $numero10 is: $resultado9</p>";
         }
     ?>
 </body>
